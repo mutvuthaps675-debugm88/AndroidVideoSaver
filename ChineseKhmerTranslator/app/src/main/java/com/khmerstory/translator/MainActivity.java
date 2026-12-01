@@ -115,6 +115,11 @@ public class MainActivity extends Activity {
         root.addView(title);
         TextView subtitle = label("中文小说 → ភាសាខ្មែរ • បិទភ្ជាប់អត្ថបទ ឬបើកឯកសារ .txt");
         root.addView(subtitle);
+        Button dub = bigButton("🎬 បញ្ចូលសំលេងខ្មែរក្នុងវីដេអូ", blue);
+        dub.setOnClickListener(v -> startActivity(new Intent(this, DubActivity.class)));
+        LinearLayout.LayoutParams dubLp = new LinearLayout.LayoutParams(-1, -2);
+        dubLp.topMargin = dp(10);
+        root.addView(dub, dubLp);
 
         // --- Engine card
         LinearLayout engineCard = card();
